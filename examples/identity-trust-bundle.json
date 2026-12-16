@@ -1,0 +1,263 @@
+{
+  "audit": {
+    "entries": 2,
+    "head": "2c4cda1f6c624d2291247765de036a7fc3784accb4b911ad86918620e6e03fc1",
+    "valid": true
+  },
+  "bundle_sha256": "711bfc1c249aa50d55e04e6e9afe884d18d7de94aadfd8ca338a3ec972fe5f06",
+  "execution": {
+    "deployment_executed": false,
+    "deployment_permitted": false,
+    "release_executed": false
+  },
+  "live": {
+    "assurance": {
+      "required_for_step_up": "AAL2 minimum; AAL3 for high-risk owner/security authority",
+      "status": "NOT_VERIFIED"
+    },
+    "asymmetric_signatures": {
+      "reason": "No production signature verifier or trusted signing keys are provisioned.",
+      "status": "NOT_VERIFIED"
+    },
+    "authenticated_time": {
+      "reason": "No production TSA token verifier and authenticated clock source is provisioned.",
+      "status": "NOT_VERIFIED"
+    },
+    "blockers": [
+      "PRODUCTION_IDENTITY_NOT_VERIFIED",
+      "TRUST_ANCHORS_NOT_VERIFIED",
+      "AUTHENTICATED_TIME_NOT_VERIFIED",
+      "PRODUCTION_ASYMMETRIC_SIGNATURES_NOT_VERIFIED",
+      "LIVE_REVOCATION_STATUS_NOT_VERIFIED",
+      "IDENTITY_ASSURANCE_NOT_VERIFIED",
+      "READINESS_L1_FOUNDATION_GAPS_OPEN"
+    ],
+    "decision": "BLOCK",
+    "execution": {
+      "deployment_executed": false,
+      "deployment_permitted": false,
+      "release_executed": false
+    },
+    "production_identity": {
+      "reason": "No production OIDC/WebAuthn/passkey verifier or authenticated principal registry is provisioned.",
+      "status": "NOT_VERIFIED"
+    },
+    "readiness": {
+      "L1_requires": [
+        "production identity authenticated",
+        "production trust anchors verified",
+        "authenticated time verified"
+      ],
+      "current": "L0_BLOCKED",
+      "upstream_gap_count": 11,
+      "upstream_reported_level": "L0_BLOCKED"
+    },
+    "readiness_level": "L0_BLOCKED",
+    "revocation": {
+      "reason": "No authenticated fresh production CRL/OCSP status evidence is present.",
+      "status": "NOT_VERIFIED"
+    },
+    "schema": "ProductionIdentityTrustLiveDecision/1",
+    "trust_anchors": {
+      "reason": "No independently provisioned and pinned production root/intermediate chain is evidenced.",
+      "status": "NOT_VERIFIED",
+      "trustanchorproof_live_decision": "BLOCK"
+    },
+    "upstream": {
+      "authorityproof_decision": "BLOCK",
+      "readinessproof_level": "L0_BLOCKED",
+      "readinessproof_live_verdict": "BLOCKED",
+      "repo27": {
+        "distinct_principals_required": true,
+        "execution_enabled": false,
+        "live_approval_count": 0,
+        "quorum_required": 4,
+        "repo27_live_decision": "BLOCK",
+        "repo27_present": true,
+        "roles": [
+          "owner",
+          "change_manager",
+          "security",
+          "deployment_authorization"
+        ]
+      },
+      "trustanchorproof_decision": "BLOCK"
+    }
+  },
+  "schema": "IdentityTrustOfflineBundle/1",
+  "synthetic_fixture_separate": true,
+  "upstream": {
+    "count": 28,
+    "repositories": [
+      {
+        "errors": [],
+        "manifest_sha256": "3af9a23ab6110228fa5d7e9d34ae8927324bb1f62f4f56ec406ec9dccc99f6df",
+        "repository": "GateProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "c82b63f5c6783407db540790db6bedd9cc2ce8a1313d1aae7ca064401a07872b",
+        "repository": "TransportProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "fd67cfaf7d187e250f823970250b3395aec8b90e36caa5476bb7af144a7b821f",
+        "repository": "ApkProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "344063efedbf8af33f136e273479b1fcb138f050e0942753a222ffb7a7a66073",
+        "repository": "CommsProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "b660796952169577b744aac302ace33cf43f017bfd47bb100c89d5551406b046",
+        "repository": "IdentityProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "a0f5efbb87e9c5c12d0a5414017a6e26012ea055e0e5417ffcf3237d3a7f9dd0",
+        "repository": "SignProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "316399d2df3e208ac34593b63d9d9a778f2beadfaa88e59b86dd3bbb9d308d52",
+        "repository": "DependencyProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "babedaf848ec2cd964768cc87cd6fbfd162c307c7e685430faabf203120a0494",
+        "repository": "BuildProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "e41e53bcb12363fa19393003bbfbfe286bccf04d472203a82d601bb9b4a568de",
+        "repository": "ReleaseGateProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "e301b5127216d73cba9d15e5c6d6c0af03b05f01d47d431c70e049161a7e5a80",
+        "repository": "ArtifactBindingProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "38f8c7f237fddd90a12917f054acc505af200d681883832e5eedc4f5f82c937c",
+        "repository": "AttestationProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "1be16c83cf116b19e779c89f02cb184fda3e3517e7d0c4fc90d3745978108693",
+        "repository": "TransparencyProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "2fb7af6b6a8fcf084ab437deeb350a5bac2ee9673d5f59d3df965fd19daa4e40",
+        "repository": "RoundTable",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "266525c6a3e9177cc05cd12291a573aba298a653ee8c3c724a07078501ae0ce5",
+        "repository": "PluginProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "b8336aec885c86a8f2334bd87af1183653068c53e42c9b51028eb72108e80df9",
+        "repository": "PolicyProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "88b5d17219a07c24ae0c35f6413ab936411c88fa02b35de56c266e3f9f13b50d",
+        "repository": "AuthorityProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "7d9be07a13da284f3ef341caf62c9d5a567f8847793b1ff98ce4446c10310155",
+        "repository": "ExecutionProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "ff99ffe9881894768399f9a53162b8d61a27a297689c2e5549db79badce7406e",
+        "repository": "BoundaryProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "2b08cd481e1ad6f6c94abff65389624c422fe3c78ddb2a2700c0c5a8eb2431a0",
+        "repository": "TrustAnchorProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "3ecfd11fe05122292aee9471f0de78062a6ccb60915e35eb8c329f54162e7f56",
+        "repository": "WitnessProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "7b8dbdaf7a6fd5c4a1865920abf57f4c2bd1afaefdc74cf5eebd0c0e661bf815",
+        "repository": "ContinuityProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "b7901d8e12f62889742d22baad7b4745a81058d56f6670b973d9bb00627bbc13",
+        "repository": "RecoveryProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "914be36f19f5ea0830cfa0a6dd71fa1ddfe3e77595f9cf3312edec7ce9e70d53",
+        "repository": "AcceptanceProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "3bf550769b54be7a747a3ff1d0f195e3878838ed5bbe3433c2059c459a7ea982",
+        "repository": "ReadinessProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "e2e5ca0cfe6bb0ad381fca81669ca22e79c66677cb4b8ff153848153995836a5",
+        "repository": "FoundationProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "ca97fb0e003fda462216e32d08b249b118b0952927a6424aaa1df558e3598821",
+        "repository": "SystemProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "4b644f2547a4e59f6c524353a24bea6991a87d6d019ecfb6a198526b29275648",
+        "repository": "DeploymentProof",
+        "valid": true
+      },
+      {
+        "errors": [],
+        "manifest_sha256": "65bfef8a918db11af0b9b3a596f398d306e85a6d4c75390f5771c1d544c04cd8",
+        "repository": "DeploymentAuthorityProof",
+        "valid": true
+      }
+    ],
+    "valid": true
+  }
+}

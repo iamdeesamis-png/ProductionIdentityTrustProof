@@ -1,0 +1,44 @@
+{
+  "certificates": [
+    {
+      "fingerprint": "e0d1dd29b9341b9eaa150813fddcffdccc65067053e655a2eb0f5455cfa74ac5",
+      "issuer_fingerprint": null,
+      "not_after": 1800009000,
+      "not_before": 1799999000,
+      "pinned_root": true,
+      "purposes": [
+        "certificate-signing"
+      ],
+      "role": "root",
+      "signature_valid": true,
+      "status": "ACTIVE"
+    },
+    {
+      "fingerprint": "7840c987d667b23d891a9d7c74383995c55876d9c4aa37285ea4e9ca3dafbf8a",
+      "issuer_fingerprint": "e0d1dd29b9341b9eaa150813fddcffdccc65067053e655a2eb0f5455cfa74ac5",
+      "not_after": 1800009000,
+      "not_before": 1799999000,
+      "pinned_root": false,
+      "purposes": [
+        "certificate-signing"
+      ],
+      "role": "intermediate",
+      "signature_valid": true,
+      "status": "ACTIVE"
+    },
+    {
+      "fingerprint": "ab842173f1ef684b9f7d4fcf1c2798904a9a665df0b58c8ed93d5fd2f792dbf4",
+      "issuer_fingerprint": "7840c987d667b23d891a9d7c74383995c55876d9c4aa37285ea4e9ca3dafbf8a",
+      "not_after": 1800009000,
+      "not_before": 1799999000,
+      "pinned_root": false,
+      "purposes": [
+        "deployment-approval"
+      ],
+      "role": "leaf",
+      "signature_valid": true,
+      "status": "ACTIVE"
+    }
+  ],
+  "schema": "SyntheticCertificateChain/1"
+}

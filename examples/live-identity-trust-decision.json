@@ -1,0 +1,74 @@
+{
+  "assurance": {
+    "required_for_step_up": "AAL2 minimum; AAL3 for high-risk owner/security authority",
+    "status": "NOT_VERIFIED"
+  },
+  "asymmetric_signatures": {
+    "reason": "No production signature verifier or trusted signing keys are provisioned.",
+    "status": "NOT_VERIFIED"
+  },
+  "authenticated_time": {
+    "reason": "No production TSA token verifier and authenticated clock source is provisioned.",
+    "status": "NOT_VERIFIED"
+  },
+  "blockers": [
+    "PRODUCTION_IDENTITY_NOT_VERIFIED",
+    "TRUST_ANCHORS_NOT_VERIFIED",
+    "AUTHENTICATED_TIME_NOT_VERIFIED",
+    "PRODUCTION_ASYMMETRIC_SIGNATURES_NOT_VERIFIED",
+    "LIVE_REVOCATION_STATUS_NOT_VERIFIED",
+    "IDENTITY_ASSURANCE_NOT_VERIFIED",
+    "READINESS_L1_FOUNDATION_GAPS_OPEN"
+  ],
+  "decision": "BLOCK",
+  "execution": {
+    "deployment_executed": false,
+    "deployment_permitted": false,
+    "release_executed": false
+  },
+  "production_identity": {
+    "reason": "No production OIDC/WebAuthn/passkey verifier or authenticated principal registry is provisioned.",
+    "status": "NOT_VERIFIED"
+  },
+  "readiness": {
+    "L1_requires": [
+      "production identity authenticated",
+      "production trust anchors verified",
+      "authenticated time verified"
+    ],
+    "current": "L0_BLOCKED",
+    "upstream_gap_count": 11,
+    "upstream_reported_level": "L0_BLOCKED"
+  },
+  "readiness_level": "L0_BLOCKED",
+  "revocation": {
+    "reason": "No authenticated fresh production CRL/OCSP status evidence is present.",
+    "status": "NOT_VERIFIED"
+  },
+  "schema": "ProductionIdentityTrustLiveDecision/1",
+  "trust_anchors": {
+    "reason": "No independently provisioned and pinned production root/intermediate chain is evidenced.",
+    "status": "NOT_VERIFIED",
+    "trustanchorproof_live_decision": "BLOCK"
+  },
+  "upstream": {
+    "authorityproof_decision": "BLOCK",
+    "readinessproof_level": "L0_BLOCKED",
+    "readinessproof_live_verdict": "BLOCKED",
+    "repo27": {
+      "distinct_principals_required": true,
+      "execution_enabled": false,
+      "live_approval_count": 0,
+      "quorum_required": 4,
+      "repo27_live_decision": "BLOCK",
+      "repo27_present": true,
+      "roles": [
+        "owner",
+        "change_manager",
+        "security",
+        "deployment_authorization"
+      ]
+    },
+    "trustanchorproof_decision": "BLOCK"
+  }
+}

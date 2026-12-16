@@ -1,0 +1,15 @@
+name: ProductionIdentityTrustProof offline tests
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compile stdlib package
+        run: python3 -m compileall -q identitytrust tests
+      - name: Unit, integration, negative and fuzz tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Synthetic-only identity and trust fixtures
+        run: python3 -m identitytrust simulate-synthetic

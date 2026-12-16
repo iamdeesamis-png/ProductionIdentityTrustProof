@@ -1,0 +1,18 @@
+{
+  "assurance_level": "AAL2",
+  "audience": "synthetic-audience",
+  "challenge": "synthetic-challenge",
+  "credential_id_fingerprint": "cf88677cf5cd54e6ac378c97d0dc7678053a968c53b428330bdf8de3029b96aa",
+  "expires_at": 1800000100,
+  "issued_at": 1799999990,
+  "issuer": "synthetic-rp",
+  "origin": "https://synthetic.example",
+  "provider": "webauthn",
+  "rp_id": "synthetic.example",
+  "schema": "IdentityAssertion/1",
+  "sign_count": 1,
+  "signature": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "subject_fingerprint": "68c6a33353a153565619cbc666eda41547a1842f63ec0a093f12c6b2395ebdff",
+  "user_present": true,
+  "user_verified": true
+}

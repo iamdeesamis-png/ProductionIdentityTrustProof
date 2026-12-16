@@ -1,0 +1,49 @@
+test_aal3_requires_hardware_binding (test_identitytrust.IdentityTrustTests.test_aal3_requires_hardware_binding) ... ok
+test_assurance_aal2_satisfied (test_identitytrust.IdentityTrustTests.test_assurance_aal2_satisfied) ... ok
+test_asymmetric_signature_interface_not_verified (test_identitytrust.IdentityTrustTests.test_asymmetric_signature_interface_not_verified) ... ok
+test_audit_chain_valid_and_redacted (test_identitytrust.IdentityTrustTests.test_audit_chain_valid_and_redacted) ... ok
+test_audit_tamper_detected (test_identitytrust.IdentityTrustTests.test_audit_tamper_detected) ... ok
+test_broken_certificate_chain_rejected (test_identitytrust.IdentityTrustTests.test_broken_certificate_chain_rejected) ... ok
+test_certificate_purpose_mismatch_rejected (test_identitytrust.IdentityTrustTests.test_certificate_purpose_mismatch_rejected) ... ok
+test_certificate_signature_unverified_rejected (test_identitytrust.IdentityTrustTests.test_certificate_signature_unverified_rejected) ... ok
+test_duplicate_principal_fingerprint_rejected (test_identitytrust.IdentityTrustTests.test_duplicate_principal_fingerprint_rejected) ... ok
+test_exact_28_upstream_manifests_pass (test_identitytrust.IdentityTrustTests.test_exact_28_upstream_manifests_pass) ... ok
+test_expired_assertion_rejected (test_identitytrust.IdentityTrustTests.test_expired_assertion_rejected) ... ok
+test_expired_certificate_rejected (test_identitytrust.IdentityTrustTests.test_expired_certificate_rejected) ... ok
+test_forged_assertion_shape_rejected (test_identitytrust.IdentityTrustTests.test_forged_assertion_shape_rejected) ... ok
+test_future_assertion_rejected (test_identitytrust.IdentityTrustTests.test_future_assertion_rejected) ... ok
+test_fuzz_assertion_wrong_types_fail_closed (test_identitytrust.IdentityTrustTests.test_fuzz_assertion_wrong_types_fail_closed) ... ok
+test_fuzz_certificate_expiry_types_fail_closed (test_identitytrust.IdentityTrustTests.test_fuzz_certificate_expiry_types_fail_closed) ... ok
+test_fuzz_revocation_status_fail_closed (test_identitytrust.IdentityTrustTests.test_fuzz_revocation_status_fail_closed) ... ok
+test_fuzz_timestamp_time_types_fail_closed (test_identitytrust.IdentityTrustTests.test_fuzz_timestamp_time_types_fail_closed) ... ok
+test_good_revocation_status_passes_synthetic (test_identitytrust.IdentityTrustTests.test_good_revocation_status_passes_synthetic) ... ok
+test_identity_signature_production_not_verified (test_identitytrust.IdentityTrustTests.test_identity_signature_production_not_verified) ... ok
+test_live_evaluation_blocked_l0 (test_identitytrust.IdentityTrustTests.test_live_evaluation_blocked_l0) ... ok
+test_live_identity_trust_and_time_not_verified (test_identitytrust.IdentityTrustTests.test_live_identity_trust_and_time_not_verified) ... ok
+test_no_execution_flags_enabled (test_identitytrust.IdentityTrustTests.test_no_execution_flags_enabled) ... ok
+test_oidc_assertion_shape_passes (test_identitytrust.IdentityTrustTests.test_oidc_assertion_shape_passes) ... ok
+test_oidc_disallowed_algorithm_rejected (test_identitytrust.IdentityTrustTests.test_oidc_disallowed_algorithm_rejected) ... ok
+test_principal_registry_fingerprint_only_passes (test_identitytrust.IdentityTrustTests.test_principal_registry_fingerprint_only_passes) ... ok
+test_readiness_remains_l0_and_authority_not_live (test_identitytrust.IdentityTrustTests.test_readiness_remains_l0_and_authority_not_live) ... ok
+test_registry_pii_rejected (test_identitytrust.IdentityTrustTests.test_registry_pii_rejected) ... ok
+test_repo27_four_role_policy_integration (test_identitytrust.IdentityTrustTests.test_repo27_four_role_policy_integration) ... ok
+test_revocation_subject_fingerprint_required (test_identitytrust.IdentityTrustTests.test_revocation_subject_fingerprint_required) ... ok
+test_revoked_identity_rejected (test_identitytrust.IdentityTrustTests.test_revoked_identity_rejected) ... ok
+test_stale_revocation_evidence_rejected (test_identitytrust.IdentityTrustTests.test_stale_revocation_evidence_rejected) ... ok
+test_stale_timestamp_rejected (test_identitytrust.IdentityTrustTests.test_stale_timestamp_rejected) ... ok
+test_step_up_requires_user_verification (test_identitytrust.IdentityTrustTests.test_step_up_requires_user_verification) ... ok
+test_suspended_identity_rejected (test_identitytrust.IdentityTrustTests.test_suspended_identity_rejected) ... ok
+test_synthetic_certificate_chain_passes (test_identitytrust.IdentityTrustTests.test_synthetic_certificate_chain_passes) ... ok
+test_synthetic_webauthn_assertion_shape_passes (test_identitytrust.IdentityTrustTests.test_synthetic_webauthn_assertion_shape_passes) ... ok
+test_timestamp_clock_skew_rejected (test_identitytrust.IdentityTrustTests.test_timestamp_clock_skew_rejected) ... ok
+test_timestamp_replay_rejected (test_identitytrust.IdentityTrustTests.test_timestamp_replay_rejected) ... ok
+test_tsa_fixture_shape_and_freshness_pass (test_identitytrust.IdentityTrustTests.test_tsa_fixture_shape_and_freshness_pass) ... ok
+test_tsa_signature_invalid_rejected (test_identitytrust.IdentityTrustTests.test_tsa_signature_invalid_rejected) ... ok
+test_unpinned_root_rejected (test_identitytrust.IdentityTrustTests.test_unpinned_root_rejected) ... ok
+test_webauthn_user_verification_required (test_identitytrust.IdentityTrustTests.test_webauthn_user_verification_required) ... ok
+test_wrong_assurance_level_rejected (test_identitytrust.IdentityTrustTests.test_wrong_assurance_level_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.154s
+
+OK

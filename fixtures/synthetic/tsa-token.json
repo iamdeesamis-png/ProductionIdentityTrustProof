@@ -1,0 +1,8 @@
+{
+  "evidence_digest": "e0034d880573f5e8867f8a25f7e0aab0c5870a681c08d967138d785fe8336bb9",
+  "gen_time": 1799999990,
+  "nonce_replayed": false,
+  "schema": "SyntheticTsaToken/1",
+  "signature_valid": true,
+  "tsa_fingerprint": "4eab8649acc305758802dbe640d5102da27d72cd512a4600d78e92db2a01fbcd"
+}

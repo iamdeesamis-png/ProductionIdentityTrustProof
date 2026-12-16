@@ -1,0 +1,74 @@
+{
+  "schema": "ProductionIdentityTrustLiveDecision/1",
+  "decision": "BLOCK",
+  "readiness_level": "L0_BLOCKED",
+  "production_identity": {
+    "status": "NOT_VERIFIED",
+    "reason": "No production OIDC/WebAuthn/passkey verifier or authenticated principal registry is provisioned."
+  },
+  "trust_anchors": {
+    "status": "NOT_VERIFIED",
+    "reason": "No independently provisioned and pinned production root/intermediate chain is evidenced.",
+    "trustanchorproof_live_decision": "BLOCK"
+  },
+  "authenticated_time": {
+    "status": "NOT_VERIFIED",
+    "reason": "No production TSA token verifier and authenticated clock source is provisioned."
+  },
+  "revocation": {
+    "status": "NOT_VERIFIED",
+    "reason": "No authenticated fresh production CRL/OCSP status evidence is present."
+  },
+  "asymmetric_signatures": {
+    "status": "NOT_VERIFIED",
+    "reason": "No production signature verifier or trusted signing keys are provisioned."
+  },
+  "assurance": {
+    "status": "NOT_VERIFIED",
+    "required_for_step_up": "AAL2 minimum; AAL3 for high-risk owner/security authority"
+  },
+  "upstream": {
+    "repo27": {
+      "repo27_present": true,
+      "repo27_live_decision": "BLOCK",
+      "roles": [
+        "owner",
+        "change_manager",
+        "security",
+        "deployment_authorization"
+      ],
+      "quorum_required": 4,
+      "distinct_principals_required": true,
+      "live_approval_count": 0,
+      "execution_enabled": false
+    },
+    "authorityproof_decision": "BLOCK",
+    "trustanchorproof_decision": "BLOCK",
+    "readinessproof_level": "L0_BLOCKED",
+    "readinessproof_live_verdict": "BLOCKED"
+  },
+  "blockers": [
+    "PRODUCTION_IDENTITY_NOT_VERIFIED",
+    "TRUST_ANCHORS_NOT_VERIFIED",
+    "AUTHENTICATED_TIME_NOT_VERIFIED",
+    "PRODUCTION_ASYMMETRIC_SIGNATURES_NOT_VERIFIED",
+    "LIVE_REVOCATION_STATUS_NOT_VERIFIED",
+    "IDENTITY_ASSURANCE_NOT_VERIFIED",
+    "READINESS_L1_FOUNDATION_GAPS_OPEN"
+  ],
+  "readiness": {
+    "current": "L0_BLOCKED",
+    "L1_requires": [
+      "production identity authenticated",
+      "production trust anchors verified",
+      "authenticated time verified"
+    ],
+    "upstream_reported_level": "L0_BLOCKED",
+    "upstream_gap_count": 11
+  },
+  "execution": {
+    "deployment_permitted": false,
+    "deployment_executed": false,
+    "release_executed": false
+  }
+}

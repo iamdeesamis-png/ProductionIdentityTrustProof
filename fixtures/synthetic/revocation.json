@@ -1,0 +1,8 @@
+{
+  "next_update": 1800000200,
+  "schema": "SyntheticRevocationStatus/1",
+  "signature_valid": true,
+  "status": "GOOD",
+  "subject_fingerprint": "ab842173f1ef684b9f7d4fcf1c2798904a9a665df0b58c8ed93d5fd2f792dbf4",
+  "this_update": 1799999900
+}

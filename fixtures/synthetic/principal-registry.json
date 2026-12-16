@@ -1,0 +1,10 @@
+{
+  "principals": [
+    {
+      "assurance_level": "AAL2",
+      "principal_fingerprint": "04b96d80192a5eb9a137e99e3b90208e9e84729f8066a60bfc8c25e4bd8f6c20",
+      "status": "ACTIVE"
+    }
+  ],
+  "schema": "PrincipalFingerprintRegistry/1"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "IdentityTrustSyntheticSimulation/1",
+  "synthetic_only": true,
+  "identity_shape": {
+    "errors": [],
+    "signature": {
+      "status": "NOT_VERIFIED",
+      "verified": false,
+      "reason": "Production OIDC/WebAuthn cryptographic verifier and trusted issuer keys are not provisioned.",
+      "synthetic_adapter_available": true
+    }
+  },
+  "principal_registry": {
+    "valid": true,
+    "count": 1,
+    "errors": []
+  },
+  "certificate_chain": {
+    "valid": true,
+    "errors": [],
+    "synthetic_only": true,
+    "production_trust_established": false
+  },
+  "timestamp": {
+    "valid": true,
+    "errors": [],
+    "synthetic_only": true,
+    "authenticated_time_established": false
+  },
+  "revocation": {
+    "valid": true,
+    "errors": [],
+    "synthetic_only": true,
+    "production_status_verified": false
+  },
+  "asymmetric_signature": {
+    "status": "NOT_VERIFIED",
+    "verified": false,
+    "reason": "No production asymmetric verifier, key custody or trusted certificate chain is configured.",
+    "synthetic_vector_supported": true
+  },
+  "assurance": {
+    "valid": true,
+    "actual": "AAL2",
+    "required": "AAL2",
+    "errors": []
+  },
+  "production_identity_established": false,
+  "production_trust_established": false,
+  "authenticated_time_established": false,
+  "execution": {
+    "deployment_permitted": false,
+    "deployment_executed": false,
+    "release_executed": false
+  }
+}
